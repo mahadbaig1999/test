@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const FALLBACK_URL = "https://fakestoreapi.com";
-const BASE_URL = (process.env.REACT_API || FALLBACK_URL).trim();
+const BASE_URL = (process.env.REACT_APP_API_URL || FALLBACK_URL).trim();
 
 export const callAPI = async (method, endpoint, data = null) => {
   if (!BASE_URL) {
