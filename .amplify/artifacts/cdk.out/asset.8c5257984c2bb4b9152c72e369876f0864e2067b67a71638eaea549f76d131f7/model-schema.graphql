@@ -1,0 +1,6 @@
+type products @model(timestamps: null) @auth(rules: [{allow: public, provider: apiKey}])
+{
+  id: Int! @primaryKey @default
+  name: String!
+  price: Float!
+}

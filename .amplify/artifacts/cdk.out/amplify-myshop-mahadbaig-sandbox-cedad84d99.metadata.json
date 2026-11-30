@@ -1,0 +1,1978 @@
+{
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99": [
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...defineBackend in @aws-amplify/backend...",
+        "<anonymous> (/home/mahadbaig/websitetest/E-commerce-website-using-React-Redux/amplify/backend.ts:4:1)",
+        "...node internals, @aws-amplify/backend-deployer, @aws-cdk/toolkit-lib..."
+      ]
+    },
+    {
+      "type": "aws:cdk:templateFile",
+      "data": "amplify-myshop-mahadbaig-sandbox-cedad84d99.template.json"
+    },
+    {
+      "type": "aws:cdk:stack-tags",
+      "data": [
+        {
+          "key": "amplify:deployment-type",
+          "value": "sandbox"
+        },
+        {
+          "key": "created-by",
+          "value": "amplify"
+        }
+      ]
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/deploymentType": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "deploymentType"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...<anonymous> in @aws-amplify/backend-output-storage...",
+        "Array.forEach (:)",
+        "...@aws-amplify/backend-output-storage, defineBackend in @aws-amplify/backend...",
+        "<anonymous> (/home/mahadbaig/websitetest/E-commerce-website-using-React-Redux/amplify/backend.ts:4:1)",
+        "...node internals, @aws-amplify/backend-deployer, @aws-cdk/toolkit-lib..."
+      ]
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/region": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "region"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...<anonymous> in @aws-amplify/backend-output-storage...",
+        "Array.forEach (:)",
+        "...@aws-amplify/backend-output-storage, defineBackend in @aws-amplify/backend...",
+        "<anonymous> (/home/mahadbaig/websitetest/E-commerce-website-using-React-Redux/amplify/backend.ts:4:1)",
+        "...node internals, @aws-amplify/backend-deployer, @aws-cdk/toolkit-lib..."
+      ]
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data": [
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...<anonymous> in @aws-amplify/backend...",
+        "Array.forEach (:)",
+        "...defineBackend in @aws-amplify/backend...",
+        "<anonymous> (/home/mahadbaig/websitetest/E-commerce-website-using-React-Redux/amplify/backend.ts:4:1)",
+        "...node internals..."
+      ]
+    },
+    {
+      "type": "aws:cdk:templateFile",
+      "data": "amplifymyshopmahadbaigsandboxcedad84d99dataB74FE950.nested.template.json"
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/awsAppsyncApiId": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "awsAppsyncApiId"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...<anonymous> in @aws-amplify/backend-output-storage...",
+        "Array.forEach (:)",
+        "...@aws-amplify/backend-output-storage, @aws-amplify/graphql-api-construct, @aws-amplify/backend-data, <anonymous> in @aws-amplify/backend...",
+        "Array.forEach (:)"
+      ]
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/awsAppsyncApiEndpoint": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "awsAppsyncApiEndpoint"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...<anonymous> in @aws-amplify/backend-output-storage...",
+        "Array.forEach (:)",
+        "...@aws-amplify/backend-output-storage, @aws-amplify/graphql-api-construct, @aws-amplify/backend-data, <anonymous> in @aws-amplify/backend...",
+        "Array.forEach (:)"
+      ]
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/awsAppsyncAuthenticationType": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "awsAppsyncAuthenticationType"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...<anonymous> in @aws-amplify/backend-output-storage...",
+        "Array.forEach (:)",
+        "...@aws-amplify/backend-output-storage, @aws-amplify/graphql-api-construct, @aws-amplify/backend-data, <anonymous> in @aws-amplify/backend...",
+        "Array.forEach (:)"
+      ]
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/awsAppsyncRegion": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "awsAppsyncRegion"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...<anonymous> in @aws-amplify/backend-output-storage...",
+        "Array.forEach (:)",
+        "...@aws-amplify/backend-output-storage, @aws-amplify/graphql-api-construct, @aws-amplify/backend-data, <anonymous> in @aws-amplify/backend...",
+        "Array.forEach (:)"
+      ]
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/amplifyApiModelSchemaS3Uri": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "amplifyApiModelSchemaS3Uri"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...<anonymous> in @aws-amplify/backend-output-storage...",
+        "Array.forEach (:)",
+        "...@aws-amplify/backend-output-storage, @aws-amplify/graphql-api-construct, @aws-amplify/backend-data, <anonymous> in @aws-amplify/backend...",
+        "Array.forEach (:)"
+      ]
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/awsAppsyncApiKey": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "awsAppsyncApiKey"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...<anonymous> in @aws-amplify/backend-output-storage...",
+        "Array.forEach (:)",
+        "...@aws-amplify/backend-output-storage, @aws-amplify/graphql-api-construct, @aws-amplify/backend-data, <anonymous> in @aws-amplify/backend...",
+        "Array.forEach (:)"
+      ]
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/awsAppsyncAdditionalAuthenticationTypes": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "awsAppsyncAdditionalAuthenticationTypes"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...<anonymous> in @aws-amplify/backend-output-storage...",
+        "Array.forEach (:)",
+        "...@aws-amplify/backend-output-storage, @aws-amplify/graphql-api-construct, @aws-amplify/backend-data, <anonymous> in @aws-amplify/backend...",
+        "Array.forEach (:)"
+      ]
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/BootstrapVersion": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "BootstrapVersion"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/CheckBootstrapVersion": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CheckBootstrapVersion"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/Custom::S3AutoDeleteObjectsCustomResourceProvider": [
+    {
+      "type": "aws:cdk:is-custom-resource-handler-customResourceProvider",
+      "data": true
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/Custom::CDKBucketDeployment8693BB64968944B69AAFB0CC9EB8756C1536MiB": [
+    {
+      "type": "aws:cdk:is-custom-resource-handler-singleton",
+      "data": true
+    },
+    {
+      "type": "aws:cdk:is-custom-resource-handler-runtime-family",
+      "data": 2
+    },
+    {
+      "type": "aws:cdk:is-custom-resource-handler-singleton",
+      "data": true
+    },
+    {
+      "type": "aws:cdk:is-custom-resource-handler-runtime-family",
+      "data": 2
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifymyshopmahadbaigsandboxcedad84d99dataamplifyDataGraphQLAPIC6C70B09ApiId": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "amplifymyshopmahadbaigsandboxcedad84d99dataamplifyDataGraphQLAPIC6C70B09ApiId"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, @aws-amplify/backend, node internals...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifymyshopmahadbaigsandboxcedad84d99dataamplifyDataGraphQLAPIC6C70B09GraphQLUrl": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "amplifymyshopmahadbaigsandboxcedad84d99dataamplifyDataGraphQLAPIC6C70B09GraphQLUrl"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, @aws-amplify/backend, node internals...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifymyshopmahadbaigsandboxcedad84d99dataamplifyDataAmplifyCodegenAssetsAmplifyCodegenAssetsDeploymentCustomResource1536MiB26E939A4DestinationBucketArn": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "amplifymyshopmahadbaigsandboxcedad84d99dataamplifyDataAmplifyCodegenAssetsAmplifyCodegenAssetsDeploymentCustomResource1536MiB26E939A4DestinationBucketArn"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, @aws-amplify/backend, node internals...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifymyshopmahadbaigsandboxcedad84d99dataamplifyDataGraphQLAPIDefaultApiKey8BD499B2ApiKey": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "amplifymyshopmahadbaigsandboxcedad84d99dataamplifyDataGraphQLAPIDefaultApiKey8BD499B2ApiKey"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, @aws-amplify/backend, node internals...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data.NestedStack/data.NestedStackResource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "data7552DF31"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, <anonymous> in @aws-amplify/backend...",
+        "Array.forEach (:)",
+        "...defineBackend in @aws-amplify/backend...",
+        "<anonymous> (/home/mahadbaig/websitetest/E-commerce-website-using-React-Redux/amplify/backend.ts:4:1)",
+        "...node internals..."
+      ]
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/CDKMetadata/Default": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CDKMetadata"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, @aws-amplify/backend, node internals...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/CDKMetadata/Condition": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CDKMetadataAvailable"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, @aws-amplify/backend, node internals...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/SQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A": [
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...<anonymous> in @aws-amplify/graphql-api-construct...",
+        "Map.forEach (:)",
+        "...@aws-amplify/graphql-api-construct..."
+      ]
+    },
+    {
+      "type": "aws:cdk:templateFile",
+      "data": "amplifymyshopmahadbaigsandboxcedad84d99dataamplifyDataSQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A747BA17D.nested.template.json"
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/products": [
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...<anonymous> in @aws-amplify/graphql-api-construct...",
+        "Set.forEach (:)",
+        "...<anonymous> in @aws-amplify/graphql-api-construct...",
+        "Array.forEach (:)",
+        "...@aws-amplify/graphql-api-construct..."
+      ]
+    },
+    {
+      "type": "aws:cdk:templateFile",
+      "data": "amplifymyshopmahadbaigsandboxcedad84d99dataamplifyDataproducts3D44D2D7.nested.template.json"
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/Custom::S3AutoDeleteObjectsCustomResourceProvider/Role": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CustomS3AutoDeleteObjectsCustomResourceProviderRole3B1BD092"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/Custom::S3AutoDeleteObjectsCustomResourceProvider/Handler": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CustomS3AutoDeleteObjectsCustomResourceProviderHandler9D90184F"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/Custom::CDKBucketDeployment8693BB64968944B69AAFB0CC9EB8756C1536MiB/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CustomCDKBucketDeployment8693BB64968944B69AAFB0CC9EB8756C1536MiBC5D8AB21"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, @aws-amplify/graphql-api-construct...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/modelIntrospectionSchemaBucket/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "modelIntrospectionSchemaBucketF566B665"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, @aws-amplify/backend-data, <anonymous> in @aws-amplify/backend...",
+        "Array.forEach (:)",
+        "...@aws-amplify/backend..."
+      ]
+    },
+    {
+      "type": "aws:cdk:analytics:mixin",
+      "data": {
+        "mixin": "aws-cdk-lib.aws_s3.mixins.BucketAutoDeleteObjects"
+      }
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/AMPLIFY_DATA_GRAPHQL_ENDPOINTParameter/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "AMPLIFYDATAGRAPHQLENDPOINTParameter1C2CBB16"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, <anonymous> in @aws-amplify/backend...",
+        "Array.map (:)",
+        "...<anonymous> in @aws-amplify/backend...",
+        "Array.forEach (:)"
+      ]
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/AMPLIFY_DATA_MODEL_INTROSPECTION_SCHEMA_BUCKET_NAMEParameter/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "AMPLIFYDATAMODELINTROSPECTIONSCHEMABUCKETNAMEParameter47BF4F44"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, <anonymous> in @aws-amplify/backend...",
+        "Array.map (:)",
+        "...<anonymous> in @aws-amplify/backend...",
+        "Array.forEach (:)"
+      ]
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/AMPLIFY_DATA_MODEL_INTROSPECTION_SCHEMA_KEYParameter/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "AMPLIFYDATAMODELINTROSPECTIONSCHEMAKEYParameterB6AEAE8A"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, <anonymous> in @aws-amplify/backend...",
+        "Array.map (:)",
+        "...<anonymous> in @aws-amplify/backend...",
+        "Array.forEach (:)"
+      ]
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/AMPLIFY_DATA_DEFAULT_NAMEParameter/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "AMPLIFYDATADEFAULTNAMEParameterE7C23CC4"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, <anonymous> in @aws-amplify/backend...",
+        "Array.map (:)",
+        "...<anonymous> in @aws-amplify/backend...",
+        "Array.forEach (:)"
+      ]
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/CDKMetadata/Default": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CDKMetadata"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, @aws-amplify/backend...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/CDKMetadata/Condition": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CDKMetadataAvailable"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, @aws-amplify/backend...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/GraphQLAPI/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "amplifyDataGraphQLAPI42A6FA33"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...@aws-amplify/graphql-api-construct, @aws-amplify/backend-data, <anonymous> in @aws-amplify/backend...",
+        "Array.forEach (:)"
+      ]
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/GraphQLAPI/TransformerSchema": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "amplifyDataGraphQLAPITransformerSchemaFF50A789"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...@aws-amplify/graphql-api-construct, @aws-amplify/backend-data, @aws-amplify/backend...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/GraphQLAPI/DefaultApiKey": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "amplifyDataGraphQLAPIDefaultApiKey1C8ED374"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...@aws-amplify/graphql-api-construct, @aws-amplify/backend-data, <anonymous> in @aws-amplify/backend...",
+        "Array.forEach (:)"
+      ]
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/GraphQLAPI/NONE_DS": [
+    {
+      "type": "graphqltransformer:resourceName",
+      "data": "NONE_DS"
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/SQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/AWS679f53fac002430cb0da5b7982bd2287": [
+    {
+      "type": "aws:cdk:is-custom-resource-handler-singleton",
+      "data": true
+    },
+    {
+      "type": "aws:cdk:is-custom-resource-handler-runtime-family",
+      "data": 0
+    },
+    {
+      "type": "aws:cdk:is-custom-resource-handler-singleton",
+      "data": true
+    },
+    {
+      "type": "aws:cdk:is-custom-resource-handler-runtime-family",
+      "data": 0
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/SQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/SQLLambdaRole88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A": [
+    {
+      "type": "graphqltransformer:resourceName",
+      "data": "SQLLambdaRole88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A"
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/SQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/SQLVpcEndpoint88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2Assm": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "SQLVpcEndpoint88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2Assm"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...<anonymous> in @aws-amplify/graphql-api-construct...",
+        "Array.map (:)",
+        "...<anonymous> in @aws-amplify/graphql-api-construct...",
+        "Map.forEach (:)"
+      ]
+    },
+    {
+      "type": "graphqltransformer:resourceName",
+      "data": "SQLVpcEndpoint88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2Assm"
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/SQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/SQLVpcEndpoint88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2Assmmessages": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "SQLVpcEndpoint88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2Assmmessages"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...<anonymous> in @aws-amplify/graphql-api-construct...",
+        "Array.map (:)",
+        "...<anonymous> in @aws-amplify/graphql-api-construct...",
+        "Map.forEach (:)"
+      ]
+    },
+    {
+      "type": "graphqltransformer:resourceName",
+      "data": "SQLVpcEndpoint88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2Assmmessages"
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/SQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/SQLVpcEndpoint88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2Aec2": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "SQLVpcEndpoint88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2Aec2"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...<anonymous> in @aws-amplify/graphql-api-construct...",
+        "Array.map (:)",
+        "...<anonymous> in @aws-amplify/graphql-api-construct...",
+        "Map.forEach (:)"
+      ]
+    },
+    {
+      "type": "graphqltransformer:resourceName",
+      "data": "SQLVpcEndpoint88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2Aec2"
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/SQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/SQLVpcEndpoint88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2Aec2messages": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "SQLVpcEndpoint88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2Aec2messages"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...<anonymous> in @aws-amplify/graphql-api-construct...",
+        "Array.map (:)",
+        "...<anonymous> in @aws-amplify/graphql-api-construct...",
+        "Map.forEach (:)"
+      ]
+    },
+    {
+      "type": "graphqltransformer:resourceName",
+      "data": "SQLVpcEndpoint88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2Aec2messages"
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/SQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/SQLVpcEndpoint88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2Akms": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "SQLVpcEndpoint88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2Akms"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...<anonymous> in @aws-amplify/graphql-api-construct...",
+        "Array.map (:)",
+        "...<anonymous> in @aws-amplify/graphql-api-construct...",
+        "Map.forEach (:)"
+      ]
+    },
+    {
+      "type": "graphqltransformer:resourceName",
+      "data": "SQLVpcEndpoint88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2Akms"
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/SQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/SQLFunction88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A": [
+    {
+      "type": "graphqltransformer:resourceName",
+      "data": "SQLFunction88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A"
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/SQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/SQLPatchingLambdaRole88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A": [
+    {
+      "type": "graphqltransformer:resourceName",
+      "data": "SQLPatchingLambdaRole88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A"
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/SQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/SQLLambdaLayerPatchingFunction88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A": [
+    {
+      "type": "graphqltransformer:resourceName",
+      "data": "SQLLambdaLayerPatchingFunction88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A"
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/SQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/SQLLambdaDataSource88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A": [
+    {
+      "type": "graphqltransformer:resourceName",
+      "data": "SQLLambdaDataSource88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A"
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/SQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/reference-to-amplifymyshopmahadbaigsandboxcedad84d99dataamplifyDataGraphQLAPIC6C70B09ApiId": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "referencetoamplifymyshopmahadbaigsandboxcedad84d99dataamplifyDataGraphQLAPIC6C70B09ApiId"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, @aws-amplify/backend, node internals...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/SQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/amplifymyshopmahadbaigsandboxcedad84d99dataamplifyDataSQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2ASQLLambdaDataSource88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2AEF1CB97FName": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "amplifymyshopmahadbaigsandboxcedad84d99dataamplifyDataSQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2ASQLLambdaDataSource88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2AEF1CB97FName"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, @aws-amplify/backend, node internals...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/SQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/amplifymyshopmahadbaigsandboxcedad84d99dataamplifyDataSQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2ASQLFunction88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A1763047FArn": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "amplifymyshopmahadbaigsandboxcedad84d99dataamplifyDataSQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2ASQLFunction88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A1763047FArn"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, @aws-amplify/backend, node internals...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/SQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A.NestedStack/SQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A.NestedStackResource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "amplifyDataSQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2ANestedStackSQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2ANestedStackResource793D4BAD"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, <anonymous> in @aws-amplify/graphql-api-construct...",
+        "Map.forEach (:)",
+        "...@aws-amplify/graphql-api-construct..."
+      ]
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/products/queryGetProductsResolver": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "GetproductsResolver"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...@aws-amplify/graphql-api-construct, @aws-amplify/backend-data, @aws-amplify/backend...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    },
+    {
+      "type": "graphqltransformer:resourceName",
+      "data": "Query.getProducts"
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/products/queryListProductsResolver": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "ListproductsResolver"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...@aws-amplify/graphql-api-construct, @aws-amplify/backend-data, @aws-amplify/backend...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    },
+    {
+      "type": "graphqltransformer:resourceName",
+      "data": "Query.listProducts"
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/products/mutationCreateProductsResolver": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CreateproductsResolver"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...@aws-amplify/graphql-api-construct, @aws-amplify/backend-data, @aws-amplify/backend...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    },
+    {
+      "type": "graphqltransformer:resourceName",
+      "data": "Mutation.createProducts"
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/products/mutationUpdateProductsResolver": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "UpdateproductsResolver"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...@aws-amplify/graphql-api-construct, @aws-amplify/backend-data, @aws-amplify/backend...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    },
+    {
+      "type": "graphqltransformer:resourceName",
+      "data": "Mutation.updateProducts"
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/products/mutationDeleteProductsResolver": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "DeleteproductsResolver"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...@aws-amplify/graphql-api-construct, @aws-amplify/backend-data, @aws-amplify/backend...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    },
+    {
+      "type": "graphqltransformer:resourceName",
+      "data": "Mutation.deleteProducts"
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/products/subscriptionOnCreateProductsResolver": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "SubscriptiononCreateProductsResolver"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...@aws-amplify/graphql-api-construct, @aws-amplify/backend-data, @aws-amplify/backend...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    },
+    {
+      "type": "graphqltransformer:resourceName",
+      "data": "Subscription.onCreateProducts"
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/products/subscriptionOnUpdateProductsResolver": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "SubscriptiononUpdateProductsResolver"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...@aws-amplify/graphql-api-construct, @aws-amplify/backend-data, @aws-amplify/backend...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    },
+    {
+      "type": "graphqltransformer:resourceName",
+      "data": "Subscription.onUpdateProducts"
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/products/subscriptionOnDeleteProductsResolver": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "SubscriptiononDeleteProductsResolver"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...@aws-amplify/graphql-api-construct, @aws-amplify/backend-data, @aws-amplify/backend...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    },
+    {
+      "type": "graphqltransformer:resourceName",
+      "data": "Subscription.onDeleteProducts"
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/products/reference-to-amplifymyshopmahadbaigsandboxcedad84d99dataamplifyDataGraphQLAPIC6C70B09ApiId": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "referencetoamplifymyshopmahadbaigsandboxcedad84d99dataamplifyDataGraphQLAPIC6C70B09ApiId"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, @aws-amplify/backend, node internals...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/products/reference-to-amplifymyshopmahadbaigsandboxcedad84d99dataamplifyDataGraphQLAPINONEDS6D72EEADName": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "referencetoamplifymyshopmahadbaigsandboxcedad84d99dataamplifyDataGraphQLAPINONEDS6D72EEADName"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, @aws-amplify/backend, node internals...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/products/reference-to-amplifymyshopmahadbaigsandboxcedad84d99dataamplifyDataSQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2ANestedStackSQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2ANestedStackResource86645D3DOutputs.amplifymyshopmahadbaigsandboxcedad84d99dataamplifyDataSQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2ASQLLambdaDataSource88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2AEF1CB97FName": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "referencetoamplifymyshopmahadbaigsandboxcedad84d99dataamplifyDataSQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2ANestedStackSQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2ANestedStackResource86645D3DOutputsamplifymyshopmahadbaD783A8C9"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, @aws-amplify/backend...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/products/reference-to-amplifymyshopmahadbaigsandboxcedad84d99dataamplifyDataSQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2ANestedStackSQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2ANestedStackResource86645D3DOutputs.amplifymyshopmahadbaigsandboxcedad84d99dataamplifyDataSQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2ASQLFunction88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A1763047FArn": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "referencetoamplifymyshopmahadbaigsandboxcedad84d99dataamplifyDataSQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2ANestedStackSQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2ANestedStackResource86645D3DOutputsamplifymyshopmahadba37347937"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, @aws-amplify/backend...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/products.NestedStack/products.NestedStackResource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "amplifyDataproductsNestedStackproductsNestedStackResourceA294A38C"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, <anonymous> in @aws-amplify/graphql-api-construct...",
+        "Set.forEach (:)",
+        "...<anonymous> in @aws-amplify/graphql-api-construct...",
+        "Array.forEach (:)",
+        "...@aws-amplify/graphql-api-construct..."
+      ]
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/Custom::CDKBucketDeployment8693BB64968944B69AAFB0CC9EB8756C1536MiB/ServiceRole/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CustomCDKBucketDeployment8693BB64968944B69AAFB0CC9EB8756C1536MiBServiceRoleA41FC8C2"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/modelIntrospectionSchemaBucket/Policy/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "modelIntrospectionSchemaBucketPolicy4DAB0D15"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, @aws-amplify/backend-data, @aws-amplify/backend...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    },
+    {
+      "type": "aws:cdk:analytics:mixin",
+      "data": {
+        "mixin": "aws-cdk-lib.aws_s3.mixins.BucketPolicyStatements"
+      }
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/modelIntrospectionSchemaBucket/AutoDeleteObjectsCustomResource/Default": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "modelIntrospectionSchemaBucketAutoDeleteObjectsCustomResourceFE57309F"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/modelIntrospectionSchemaBucketDeployment/AwsCliLayer/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "modelIntrospectionSchemaBucketDeploymentAwsCliLayer13C432F7"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, @aws-amplify/backend-data, @aws-amplify/backend...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/modelIntrospectionSchemaBucketDeployment/CustomResource-1536MiB/Default": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "modelIntrospectionSchemaBucketDeploymentCustomResource1536MiB104B97EC"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, @aws-amplify/backend-data, <anonymous> in @aws-amplify/backend...",
+        "Array.forEach (:)"
+      ]
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/GraphQLAPI/NONE_DS/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "amplifyDataGraphQLAPINONEDS684BF699"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, @aws-amplify/graphql-api-construct...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    },
+    {
+      "type": "graphqltransformer:resourceName",
+      "data": "NONE_DS"
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/SQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/AWS679f53fac002430cb0da5b7982bd2287/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "AWS679f53fac002430cb0da5b7982bd22872D164C4C"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, @aws-amplify/graphql-api-construct...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/SQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/SQLLambdaRole88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "SQLLambdaRole88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A9CE4E8B4"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, <anonymous> in @aws-amplify/graphql-api-construct...",
+        "Map.forEach (:)",
+        "...@aws-amplify/graphql-api-construct..."
+      ]
+    },
+    {
+      "type": "graphqltransformer:resourceName",
+      "data": "SQLLambdaRole88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A"
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/SQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/SQLLambdaRolePolicy88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "SQLLambdaRolePolicy88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A9D8BA8DC"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, <anonymous> in @aws-amplify/graphql-api-construct...",
+        "Map.forEach (:)",
+        "...@aws-amplify/graphql-api-construct..."
+      ]
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/SQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/SQLFunction88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "SQLFunction88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A7B73D2A8"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, <anonymous> in @aws-amplify/graphql-api-construct...",
+        "Map.forEach (:)",
+        "...@aws-amplify/graphql-api-construct..."
+      ]
+    },
+    {
+      "type": "graphqltransformer:resourceName",
+      "data": "SQLFunction88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A"
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/SQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/SQLPatchingLambdaRole88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "SQLPatchingLambdaRole88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A14B31103"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, <anonymous> in @aws-amplify/graphql-api-construct...",
+        "Map.forEach (:)",
+        "...@aws-amplify/graphql-api-construct..."
+      ]
+    },
+    {
+      "type": "graphqltransformer:resourceName",
+      "data": "SQLPatchingLambdaRole88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A"
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/SQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/SQLPatchingLambdaRolePolicy88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "SQLPatchingLambdaRolePolicy88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2AD462E909"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, <anonymous> in @aws-amplify/graphql-api-construct...",
+        "Map.forEach (:)",
+        "...@aws-amplify/graphql-api-construct..."
+      ]
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/SQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/SQLLambdaLayerPatchingFunction88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "SQLLambdaLayerPatchingFunction88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A2B6B8B1E"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, <anonymous> in @aws-amplify/graphql-api-construct...",
+        "Map.forEach (:)",
+        "...@aws-amplify/graphql-api-construct..."
+      ]
+    },
+    {
+      "type": "graphqltransformer:resourceName",
+      "data": "SQLLambdaLayerPatchingFunction88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A"
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/SQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/SQLLambdaLayerPatchingFunction88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/AllowInvoke:amplifymyshopmahadbaigsandboxcedad84d99dataamplifyDataSQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2ASQLLambdaLayerPatchingTopic88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A4294E4F9": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "SQLLambdaLayerPatchingFunction88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2AAllowInvokeamplifymyshopmahadbaigsandboxcedad84d99dataamplifyDataSQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2ASQLLambdaLayerPatchingTopic88b6e2981f95b7bc667A8AB526A"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, <anonymous> in @aws-amplify/graphql-api-construct...",
+        "Map.forEach (:)",
+        "...@aws-amplify/graphql-api-construct..."
+      ]
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/SQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/SQLLambdaDataSource88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "SQLLambdaDataSource88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, <anonymous> in @aws-amplify/graphql-api-construct...",
+        "Map.forEach (:)"
+      ]
+    },
+    {
+      "type": "graphqltransformer:resourceName",
+      "data": "SQLLambdaDataSource88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A"
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/SQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/CDKMetadata/Default": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CDKMetadata"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/SQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/CDKMetadata/Condition": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CDKMetadataAvailable"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/products/QuerygetProductspreAuth0Function/QuerygetProductspreAuth0Function.AppSyncFunction": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "QuerygetProductspreAuth0FunctionQuerygetProductspreAuth0FunctionAppSyncFunction1453774E"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...@aws-amplify/graphql-api-construct, @aws-amplify/backend-data, @aws-amplify/backend...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    },
+    {
+      "type": "graphqltransformer:resourceName",
+      "data": "QuerygetProductspreAuth0Function"
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/products/QuerygetProductsauth0Function/QuerygetProductsauth0Function.AppSyncFunction": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "QuerygetProductsauth0FunctionQuerygetProductsauth0FunctionAppSyncFunctionD0A5DAA1"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...@aws-amplify/graphql-api-construct, @aws-amplify/backend-data, @aws-amplify/backend...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    },
+    {
+      "type": "graphqltransformer:resourceName",
+      "data": "QuerygetProductsauth0Function"
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/products/QuerygetProductspostAuth0Function/QuerygetProductspostAuth0Function.AppSyncFunction": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "QuerygetProductspostAuth0FunctionQuerygetProductspostAuth0FunctionAppSyncFunction51AF095C"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...@aws-amplify/graphql-api-construct, @aws-amplify/backend-data, @aws-amplify/backend...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    },
+    {
+      "type": "graphqltransformer:resourceName",
+      "data": "QuerygetProductspostAuth0Function"
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/products/QueryGetProductsDataResolverFn/QueryGetProductsDataResolverFn.AppSyncFunction": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "QueryGetProductsDataResolverFnQueryGetProductsDataResolverFnAppSyncFunctionE76EF79E"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...@aws-amplify/graphql-api-construct, @aws-amplify/backend-data, @aws-amplify/backend...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    },
+    {
+      "type": "graphqltransformer:resourceName",
+      "data": "QueryGetProductsDataResolverFn"
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/products/QuerylistProductspreAuth0Function/QuerylistProductspreAuth0Function.AppSyncFunction": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "QuerylistProductspreAuth0FunctionQuerylistProductspreAuth0FunctionAppSyncFunction27CFDAE8"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...@aws-amplify/graphql-api-construct, @aws-amplify/backend-data, @aws-amplify/backend...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    },
+    {
+      "type": "graphqltransformer:resourceName",
+      "data": "QuerylistProductspreAuth0Function"
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/products/QuerylistProductsauth0Function/QuerylistProductsauth0Function.AppSyncFunction": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "QuerylistProductsauth0FunctionQuerylistProductsauth0FunctionAppSyncFunction621FD020"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...@aws-amplify/graphql-api-construct, @aws-amplify/backend-data, @aws-amplify/backend...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    },
+    {
+      "type": "graphqltransformer:resourceName",
+      "data": "QuerylistProductsauth0Function"
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/products/QuerylistProductspostAuth0Function/QuerylistProductspostAuth0Function.AppSyncFunction": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "QuerylistProductspostAuth0FunctionQuerylistProductspostAuth0FunctionAppSyncFunction08A78B52"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...@aws-amplify/graphql-api-construct, @aws-amplify/backend-data, @aws-amplify/backend...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    },
+    {
+      "type": "graphqltransformer:resourceName",
+      "data": "QuerylistProductspostAuth0Function"
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/products/QueryListProductsDataResolverFn/QueryListProductsDataResolverFn.AppSyncFunction": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "QueryListProductsDataResolverFnQueryListProductsDataResolverFnAppSyncFunction14032624"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...@aws-amplify/graphql-api-construct, @aws-amplify/backend-data, @aws-amplify/backend...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    },
+    {
+      "type": "graphqltransformer:resourceName",
+      "data": "QueryListProductsDataResolverFn"
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/products/MutationcreateProductsinit0Function/MutationcreateProductsinit0Function.AppSyncFunction": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "MutationcreateProductsinit0FunctionMutationcreateProductsinit0FunctionAppSyncFunctionC2032D7C"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...@aws-amplify/graphql-api-construct, @aws-amplify/backend-data, @aws-amplify/backend...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    },
+    {
+      "type": "graphqltransformer:resourceName",
+      "data": "MutationcreateProductsinit0Function"
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/products/MutationcreateProductspreAuth0Function/MutationcreateProductspreAuth0Function.AppSyncFunction": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "MutationcreateProductspreAuth0FunctionMutationcreateProductspreAuth0FunctionAppSyncFunction35FE924A"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...@aws-amplify/graphql-api-construct, @aws-amplify/backend-data, @aws-amplify/backend...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    },
+    {
+      "type": "graphqltransformer:resourceName",
+      "data": "MutationcreateProductspreAuth0Function"
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/products/MutationcreateProductsauth0Function/MutationcreateProductsauth0Function.AppSyncFunction": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "MutationcreateProductsauth0FunctionMutationcreateProductsauth0FunctionAppSyncFunction581B4488"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...@aws-amplify/graphql-api-construct, @aws-amplify/backend-data, @aws-amplify/backend...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    },
+    {
+      "type": "graphqltransformer:resourceName",
+      "data": "MutationcreateProductsauth0Function"
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/products/MutationcreateProductspostAuth0Function/MutationcreateProductspostAuth0Function.AppSyncFunction": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "MutationcreateProductspostAuth0FunctionMutationcreateProductspostAuth0FunctionAppSyncFunction69FC7A4E"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...@aws-amplify/graphql-api-construct, @aws-amplify/backend-data, @aws-amplify/backend...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    },
+    {
+      "type": "graphqltransformer:resourceName",
+      "data": "MutationcreateProductspostAuth0Function"
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/products/MutationCreateProductsDataResolverFn/MutationCreateProductsDataResolverFn.AppSyncFunction": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "MutationCreateProductsDataResolverFnMutationCreateProductsDataResolverFnAppSyncFunction46E960D3"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...@aws-amplify/graphql-api-construct, @aws-amplify/backend-data, @aws-amplify/backend...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    },
+    {
+      "type": "graphqltransformer:resourceName",
+      "data": "MutationCreateProductsDataResolverFn"
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/products/MutationupdateProductsinit0Function/MutationupdateProductsinit0Function.AppSyncFunction": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "MutationupdateProductsinit0FunctionMutationupdateProductsinit0FunctionAppSyncFunctionEBF2CE79"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...@aws-amplify/graphql-api-construct, @aws-amplify/backend-data, @aws-amplify/backend...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    },
+    {
+      "type": "graphqltransformer:resourceName",
+      "data": "MutationupdateProductsinit0Function"
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/products/MutationupdateProductspreAuth0Function/MutationupdateProductspreAuth0Function.AppSyncFunction": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "MutationupdateProductspreAuth0FunctionMutationupdateProductspreAuth0FunctionAppSyncFunction3E94ED26"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...@aws-amplify/graphql-api-construct, @aws-amplify/backend-data, @aws-amplify/backend...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    },
+    {
+      "type": "graphqltransformer:resourceName",
+      "data": "MutationupdateProductspreAuth0Function"
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/products/MutationupdateProductsauth0Function/MutationupdateProductsauth0Function.AppSyncFunction": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "MutationupdateProductsauth0FunctionMutationupdateProductsauth0FunctionAppSyncFunction2F81F383"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...@aws-amplify/graphql-api-construct, @aws-amplify/backend-data, @aws-amplify/backend...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    },
+    {
+      "type": "graphqltransformer:resourceName",
+      "data": "MutationupdateProductsauth0Function"
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/products/MutationupdateProductspostAuth0Function/MutationupdateProductspostAuth0Function.AppSyncFunction": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "MutationupdateProductspostAuth0FunctionMutationupdateProductspostAuth0FunctionAppSyncFunction982F3CAD"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...@aws-amplify/graphql-api-construct, @aws-amplify/backend-data, @aws-amplify/backend...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    },
+    {
+      "type": "graphqltransformer:resourceName",
+      "data": "MutationupdateProductspostAuth0Function"
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/products/MutationUpdateProductsDataResolverFn/MutationUpdateProductsDataResolverFn.AppSyncFunction": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "MutationUpdateProductsDataResolverFnMutationUpdateProductsDataResolverFnAppSyncFunctionE2DF5C59"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...@aws-amplify/graphql-api-construct, @aws-amplify/backend-data, @aws-amplify/backend...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    },
+    {
+      "type": "graphqltransformer:resourceName",
+      "data": "MutationUpdateProductsDataResolverFn"
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/products/MutationdeleteProductspreAuth0Function/MutationdeleteProductspreAuth0Function.AppSyncFunction": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "MutationdeleteProductspreAuth0FunctionMutationdeleteProductspreAuth0FunctionAppSyncFunction55AFD59C"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...@aws-amplify/graphql-api-construct, @aws-amplify/backend-data, @aws-amplify/backend...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    },
+    {
+      "type": "graphqltransformer:resourceName",
+      "data": "MutationdeleteProductspreAuth0Function"
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/products/MutationdeleteProductsauth0Function/MutationdeleteProductsauth0Function.AppSyncFunction": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "MutationdeleteProductsauth0FunctionMutationdeleteProductsauth0FunctionAppSyncFunction4113FF75"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...@aws-amplify/graphql-api-construct, @aws-amplify/backend-data, @aws-amplify/backend...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    },
+    {
+      "type": "graphqltransformer:resourceName",
+      "data": "MutationdeleteProductsauth0Function"
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/products/MutationdeleteProductspostAuth0Function/MutationdeleteProductspostAuth0Function.AppSyncFunction": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "MutationdeleteProductspostAuth0FunctionMutationdeleteProductspostAuth0FunctionAppSyncFunction7FB4AAB6"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...@aws-amplify/graphql-api-construct, @aws-amplify/backend-data, @aws-amplify/backend...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    },
+    {
+      "type": "graphqltransformer:resourceName",
+      "data": "MutationdeleteProductspostAuth0Function"
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/products/MutationDeleteProductsDataResolverFn/MutationDeleteProductsDataResolverFn.AppSyncFunction": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "MutationDeleteProductsDataResolverFnMutationDeleteProductsDataResolverFnAppSyncFunctionE8B2BA3E"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...@aws-amplify/graphql-api-construct, @aws-amplify/backend-data, @aws-amplify/backend...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    },
+    {
+      "type": "graphqltransformer:resourceName",
+      "data": "MutationDeleteProductsDataResolverFn"
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/products/SubscriptiononCreateProductsauth0Function/SubscriptiononCreateProductsauth0Function.AppSyncFunction": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "SubscriptiononCreateProductsauth0FunctionSubscriptiononCreateProductsauth0FunctionAppSyncFunction2AE37170"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...@aws-amplify/graphql-api-construct, @aws-amplify/backend-data, @aws-amplify/backend...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    },
+    {
+      "type": "graphqltransformer:resourceName",
+      "data": "SubscriptiononCreateProductsauth0Function"
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/products/SubscriptiononCreateProductspostAuth0Function/SubscriptiononCreateProductspostAuth0Function.AppSyncFunction": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "SubscriptiononCreateProductspostAuth0FunctionSubscriptiononCreateProductspostAuth0FunctionAppSyncFunction6EAE1A3C"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...@aws-amplify/graphql-api-construct, @aws-amplify/backend-data, @aws-amplify/backend...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    },
+    {
+      "type": "graphqltransformer:resourceName",
+      "data": "SubscriptiononCreateProductspostAuth0Function"
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/products/SubscriptionOnCreateProductsDataResolverFn/SubscriptionOnCreateProductsDataResolverFn.AppSyncFunction": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "SubscriptionOnCreateProductsDataResolverFnSubscriptionOnCreateProductsDataResolverFnAppSyncFunction9773529C"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...@aws-amplify/graphql-api-construct, @aws-amplify/backend-data, @aws-amplify/backend...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    },
+    {
+      "type": "graphqltransformer:resourceName",
+      "data": "SubscriptionOnCreateProductsDataResolverFn"
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/products/SubscriptiononUpdateProductsauth0Function/SubscriptiononUpdateProductsauth0Function.AppSyncFunction": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "SubscriptiononUpdateProductsauth0FunctionSubscriptiononUpdateProductsauth0FunctionAppSyncFunctionB8EA1835"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...@aws-amplify/graphql-api-construct, @aws-amplify/backend-data, @aws-amplify/backend...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    },
+    {
+      "type": "graphqltransformer:resourceName",
+      "data": "SubscriptiononUpdateProductsauth0Function"
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/products/SubscriptiononUpdateProductspostAuth0Function/SubscriptiononUpdateProductspostAuth0Function.AppSyncFunction": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "SubscriptiononUpdateProductspostAuth0FunctionSubscriptiononUpdateProductspostAuth0FunctionAppSyncFunctionDC3E8460"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...@aws-amplify/graphql-api-construct, @aws-amplify/backend-data, @aws-amplify/backend...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    },
+    {
+      "type": "graphqltransformer:resourceName",
+      "data": "SubscriptiononUpdateProductspostAuth0Function"
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/products/SubscriptionOnUpdateProductsDataResolverFn/SubscriptionOnUpdateProductsDataResolverFn.AppSyncFunction": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "SubscriptionOnUpdateProductsDataResolverFnSubscriptionOnUpdateProductsDataResolverFnAppSyncFunctionFB2738BE"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...@aws-amplify/graphql-api-construct, @aws-amplify/backend-data, @aws-amplify/backend...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    },
+    {
+      "type": "graphqltransformer:resourceName",
+      "data": "SubscriptionOnUpdateProductsDataResolverFn"
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/products/SubscriptiononDeleteProductsauth0Function/SubscriptiononDeleteProductsauth0Function.AppSyncFunction": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "SubscriptiononDeleteProductsauth0FunctionSubscriptiononDeleteProductsauth0FunctionAppSyncFunction4620CB5E"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...@aws-amplify/graphql-api-construct, @aws-amplify/backend-data, @aws-amplify/backend...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    },
+    {
+      "type": "graphqltransformer:resourceName",
+      "data": "SubscriptiononDeleteProductsauth0Function"
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/products/SubscriptiononDeleteProductspostAuth0Function/SubscriptiononDeleteProductspostAuth0Function.AppSyncFunction": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "SubscriptiononDeleteProductspostAuth0FunctionSubscriptiononDeleteProductspostAuth0FunctionAppSyncFunctionC8D96146"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...@aws-amplify/graphql-api-construct, @aws-amplify/backend-data, @aws-amplify/backend...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    },
+    {
+      "type": "graphqltransformer:resourceName",
+      "data": "SubscriptiononDeleteProductspostAuth0Function"
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/products/SubscriptionOnDeleteProductsDataResolverFn/SubscriptionOnDeleteProductsDataResolverFn.AppSyncFunction": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "SubscriptionOnDeleteProductsDataResolverFnSubscriptionOnDeleteProductsDataResolverFnAppSyncFunctionADFD2AB1"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...@aws-amplify/graphql-api-construct, @aws-amplify/backend-data, @aws-amplify/backend...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    },
+    {
+      "type": "graphqltransformer:resourceName",
+      "data": "SubscriptionOnDeleteProductsDataResolverFn"
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/products/CDKMetadata/Default": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CDKMetadata"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/products/CDKMetadata/Condition": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CDKMetadataAvailable"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/AmplifyCodegenAssets/AmplifyCodegenAssetsBucket/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "amplifyDataAmplifyCodegenAssetsAmplifyCodegenAssetsBucket9CCB4ACA"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, @aws-amplify/graphql-api-construct, @aws-amplify/backend-data, <anonymous> in @aws-amplify/backend...",
+        "Array.forEach (:)"
+      ]
+    },
+    {
+      "type": "aws:cdk:analytics:mixin",
+      "data": {
+        "mixin": "aws-cdk-lib.aws_s3.mixins.BucketAutoDeleteObjects"
+      }
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/Custom::CDKBucketDeployment8693BB64968944B69AAFB0CC9EB8756C1536MiB/ServiceRole/DefaultPolicy/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CustomCDKBucketDeployment8693BB64968944B69AAFB0CC9EB8756C1536MiBServiceRoleDefaultPolicyFF1C635B"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/SQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/SQLLayerVersionCustomResource88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/Resource/Default": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "SQLLayerVersionCustomResource88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2AF0D62421"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, @aws-amplify/graphql-api-construct...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/SQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/SQLLayerVersionCustomResource88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/CustomResourcePolicy/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "SQLLayerVersionCustomResource88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2ACustomResourcePolicy5980B9A1"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, @aws-amplify/graphql-api-construct...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/SQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/AWS679f53fac002430cb0da5b7982bd2287/ServiceRole/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "AWS679f53fac002430cb0da5b7982bd2287ServiceRoleC1EA0FF2"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/SQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/SQLLambdaRole88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/DefaultPolicy/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "SQLLambdaRole88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2ADefaultPolicy8116CCE5"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, @aws-amplify/graphql-api-construct...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/SQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/SQLPatchingLambdaRole88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/DefaultPolicy/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "SQLPatchingLambdaRole88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2ADefaultPolicy3221119D"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, @aws-amplify/graphql-api-construct...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/SQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/SQLLambdaLayerPatchingFunction88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/SQLLambdaLayerPatchingTopic88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "SQLLambdaLayerPatchingFunction88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2ASQLLambdaLayerPatchingTopic88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2ADE915A04"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, <anonymous> in @aws-amplify/graphql-api-construct...",
+        "Map.forEach (:)",
+        "...@aws-amplify/graphql-api-construct..."
+      ]
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/SQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/SQLLambdaLayerPatchingTopicARNResolver88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/Resource/Default": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "SQLLambdaLayerPatchingTopicARNResolver88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A53551D88"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, @aws-amplify/graphql-api-construct...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/SQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/SQLLambdaLayerPatchingTopicARNResolver88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/CustomResourcePolicy/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "SQLLambdaLayerPatchingTopicARNResolver88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2ACustomResourcePolicyAF6FC177"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, @aws-amplify/graphql-api-construct...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/SQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/SQLLambdaDataSource88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/ServiceRole/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "SQLLambdaDataSource88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2AServiceRole12F26833"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, @aws-amplify/graphql-api-construct...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/AmplifyCodegenAssets/AmplifyCodegenAssetsBucket/Policy/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "amplifyDataAmplifyCodegenAssetsAmplifyCodegenAssetsBucketPolicyF1C1C548"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, @aws-amplify/graphql-api-construct, @aws-amplify/backend-data...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    },
+    {
+      "type": "aws:cdk:analytics:mixin",
+      "data": {
+        "mixin": "aws-cdk-lib.aws_s3.mixins.BucketPolicyStatements"
+      }
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/AmplifyCodegenAssets/AmplifyCodegenAssetsBucket/AutoDeleteObjectsCustomResource/Default": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "amplifyDataAmplifyCodegenAssetsAmplifyCodegenAssetsBucketAutoDeleteObjectsCustomResource437F26F5"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/AmplifyCodegenAssets/AmplifyCodegenAssetsDeployment/AwsCliLayer/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "amplifyDataAmplifyCodegenAssetsAmplifyCodegenAssetsDeploymentAwsCliLayerE322F905"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, @aws-amplify/graphql-api-construct, @aws-amplify/backend-data, @aws-amplify/backend...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/AmplifyCodegenAssets/AmplifyCodegenAssetsDeployment/CustomResource-1536MiB/Default": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "amplifyDataAmplifyCodegenAssetsAmplifyCodegenAssetsDeploymentCustomResource1536MiB21775929"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, @aws-amplify/graphql-api-construct, @aws-amplify/backend-data, @aws-amplify/backend...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/SQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/SQLLambdaDataSource88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/ServiceRole/DefaultPolicy/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "SQLLambdaDataSource88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2AServiceRoleDefaultPolicy27C82810"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ]
+}

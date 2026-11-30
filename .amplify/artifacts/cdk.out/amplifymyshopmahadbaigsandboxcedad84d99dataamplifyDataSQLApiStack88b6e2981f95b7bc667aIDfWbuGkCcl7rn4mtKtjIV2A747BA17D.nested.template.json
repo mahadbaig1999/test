@@ -1,0 +1,1379 @@
+{
+ "Resources": {
+  "SQLLayerVersionCustomResource88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2AF0D62421": {
+   "Type": "Custom::SQLLayerVersionCustomResource",
+   "Properties": {
+    "ServiceToken": {
+     "Fn::GetAtt": [
+      "AWS679f53fac002430cb0da5b7982bd22872D164C4C",
+      "Arn"
+     ]
+    },
+    "Create": {
+     "Fn::Join": [
+      "",
+      [
+       "{\"service\":\"S3\",\"action\":\"getObject\",\"region\":\"us-east-1\",\"parameters\":{\"Bucket\":\"amplify-rds-layer-resources\",\"Key\":\"sql-layer-versions/",
+       {
+        "Ref": "AWS::Region"
+       },
+       "\"},\"physicalResourceId\":{\"id\":\"SQLLayerVersionCustomResource88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A\"}}"
+      ]
+     ]
+    },
+    "Update": {
+     "Fn::Join": [
+      "",
+      [
+       "{\"service\":\"S3\",\"action\":\"getObject\",\"region\":\"us-east-1\",\"parameters\":{\"Bucket\":\"amplify-rds-layer-resources\",\"Key\":\"sql-layer-versions/",
+       {
+        "Ref": "AWS::Region"
+       },
+       "\"},\"physicalResourceId\":{\"id\":\"SQLLayerVersionCustomResource88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A\"}}"
+      ]
+     ]
+    },
+    "InstallLatestAwsSdk": false
+   },
+   "DependsOn": [
+    "SQLLayerVersionCustomResource88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2ACustomResourcePolicy5980B9A1"
+   ],
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/SQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/SQLLayerVersionCustomResource88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/Resource/Default"
+   }
+  },
+  "SQLLayerVersionCustomResource88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2ACustomResourcePolicy5980B9A1": {
+   "Type": "AWS::IAM::Policy",
+   "Properties": {
+    "PolicyDocument": {
+     "Statement": [
+      {
+       "Action": "s3:GetObject",
+       "Effect": "Allow",
+       "Resource": {
+        "Fn::Join": [
+         "",
+         [
+          "arn:aws:s3:::amplify-rds-layer-resources/sql-layer-versions/",
+          {
+           "Ref": "AWS::Region"
+          }
+         ]
+        ]
+       }
+      }
+     ],
+     "Version": "2012-10-17"
+    },
+    "PolicyName": "SQLLayerVersionCustomResource88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2ACustomResourcePolicy5980B9A1",
+    "Roles": [
+     {
+      "Ref": "AWS679f53fac002430cb0da5b7982bd2287ServiceRoleC1EA0FF2"
+     }
+    ]
+   },
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/SQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/SQLLayerVersionCustomResource88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/CustomResourcePolicy/Resource"
+   }
+  },
+  "AWS679f53fac002430cb0da5b7982bd2287ServiceRoleC1EA0FF2": {
+   "Type": "AWS::IAM::Role",
+   "Properties": {
+    "AssumeRolePolicyDocument": {
+     "Statement": [
+      {
+       "Action": "sts:AssumeRole",
+       "Effect": "Allow",
+       "Principal": {
+        "Service": "lambda.amazonaws.com"
+       }
+      }
+     ],
+     "Version": "2012-10-17"
+    },
+    "ManagedPolicyArns": [
+     {
+      "Fn::Join": [
+       "",
+       [
+        "arn:",
+        {
+         "Ref": "AWS::Partition"
+        },
+        ":iam::aws:policy/service-role/AWSLambdaBasicExecutionRole"
+       ]
+      ]
+     }
+    ],
+    "Tags": [
+     {
+      "Key": "amplify:deployment-type",
+      "Value": "sandbox"
+     },
+     {
+      "Key": "amplify:friendly-name",
+      "Value": "amplifyData"
+     },
+     {
+      "Key": "created-by",
+      "Value": "amplify"
+     }
+    ]
+   },
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/SQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/AWS679f53fac002430cb0da5b7982bd2287/ServiceRole/Resource"
+   }
+  },
+  "AWS679f53fac002430cb0da5b7982bd22872D164C4C": {
+   "Type": "AWS::Lambda::Function",
+   "Properties": {
+    "Code": {
+     "S3Bucket": {
+      "Fn::Sub": "cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}"
+     },
+     "S3Key": "107fad8963264825cc449bcfac9d72effef186dd868b2c29670e8eb13ddcaee0.zip"
+    },
+    "Handler": "index.handler",
+    "Role": {
+     "Fn::GetAtt": [
+      "AWS679f53fac002430cb0da5b7982bd2287ServiceRoleC1EA0FF2",
+      "Arn"
+     ]
+    },
+    "Runtime": "nodejs24.x",
+    "Tags": [
+     {
+      "Key": "amplify:deployment-type",
+      "Value": "sandbox"
+     },
+     {
+      "Key": "amplify:friendly-name",
+      "Value": "amplifyData"
+     },
+     {
+      "Key": "created-by",
+      "Value": "amplify"
+     }
+    ],
+    "Timeout": 120
+   },
+   "DependsOn": [
+    "AWS679f53fac002430cb0da5b7982bd2287ServiceRoleC1EA0FF2"
+   ],
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/SQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/AWS679f53fac002430cb0da5b7982bd2287/Resource",
+    "aws:asset:path": "asset.107fad8963264825cc449bcfac9d72effef186dd868b2c29670e8eb13ddcaee0",
+    "aws:asset:is-bundled": false,
+    "aws:asset:property": "Code"
+   }
+  },
+  "SQLLambdaRole88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A9CE4E8B4": {
+   "Type": "AWS::IAM::Role",
+   "Properties": {
+    "AssumeRolePolicyDocument": {
+     "Statement": [
+      {
+       "Action": "sts:AssumeRole",
+       "Effect": "Allow",
+       "Principal": {
+        "Service": "lambda.amazonaws.com"
+       }
+      }
+     ],
+     "Version": "2012-10-17"
+    },
+    "RoleName": {
+     "Fn::Join": [
+      "",
+      [
+       "SQLLambdaRole88b6e29e14670-",
+       {
+        "Ref": "referencetoamplifymyshopmahadbaigsandboxcedad84d99dataamplifyDataGraphQLAPIC6C70B09ApiId"
+       },
+       "-NONE"
+      ]
+     ]
+    },
+    "Tags": [
+     {
+      "Key": "amplify:deployment-type",
+      "Value": "sandbox"
+     },
+     {
+      "Key": "amplify:friendly-name",
+      "Value": "amplifyData"
+     },
+     {
+      "Key": "created-by",
+      "Value": "amplify"
+     }
+    ]
+   },
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/SQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/SQLLambdaRole88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/Resource"
+   }
+  },
+  "SQLLambdaRole88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2ADefaultPolicy8116CCE5": {
+   "Type": "AWS::IAM::Policy",
+   "Properties": {
+    "PolicyDocument": {
+     "Statement": [
+      {
+       "Action": [
+        "ec2:CreateNetworkInterface",
+        "ec2:DescribeNetworkInterfaces",
+        "ec2:DeleteNetworkInterface"
+       ],
+       "Effect": "Allow",
+       "Resource": "*"
+      }
+     ],
+     "Version": "2012-10-17"
+    },
+    "PolicyName": "SQLLambdaRole88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2ADefaultPolicy8116CCE5",
+    "Roles": [
+     {
+      "Ref": "SQLLambdaRole88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A9CE4E8B4"
+     }
+    ]
+   },
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/SQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/SQLLambdaRole88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/DefaultPolicy/Resource"
+   }
+  },
+  "SQLLambdaRolePolicy88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A9D8BA8DC": {
+   "Type": "AWS::IAM::Policy",
+   "Properties": {
+    "PolicyDocument": {
+     "Statement": [
+      {
+       "Action": [
+        "logs:CreateLogGroup",
+        "logs:CreateLogStream",
+        "logs:PutLogEvents"
+       ],
+       "Effect": "Allow",
+       "Resource": "arn:aws:logs:*:*:*"
+      },
+      {
+       "Action": [
+        "ssm:GetParameter",
+        "ssm:GetParameters"
+       ],
+       "Effect": "Allow",
+       "Resource": [
+        "arn:aws:ssm:*:*:parameter/amplify/myshop/mahadbaig-sandbox-cedad84d99/RDS_Connect",
+        "arn:aws:ssm:*:*:parameter/amplify/shared/my-shop/RDS_Connect"
+       ]
+      }
+     ],
+     "Version": "2012-10-17"
+    },
+    "PolicyName": {
+     "Fn::Join": [
+      "",
+      [
+       "SQLLambdaRole88b6e29e14670-",
+       {
+        "Ref": "referencetoamplifymyshopmahadbaigsandboxcedad84d99dataamplifyDataGraphQLAPIC6C70B09ApiId"
+       },
+       "-NONEPolicy"
+      ]
+     ]
+    },
+    "Roles": [
+     {
+      "Ref": "SQLLambdaRole88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A9CE4E8B4"
+     }
+    ]
+   },
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/SQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/SQLLambdaRolePolicy88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/Resource"
+   }
+  },
+  "SQLVpcEndpoint88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2Assm": {
+   "Type": "AWS::EC2::VPCEndpoint",
+   "Properties": {
+    "PrivateDnsEnabled": false,
+    "SecurityGroupIds": [
+     "sg-082958b3d96edb616"
+    ],
+    "ServiceName": {
+     "Fn::Join": [
+      "",
+      [
+       "com.amazonaws.",
+       {
+        "Ref": "AWS::Region"
+       },
+       ".ssm"
+      ]
+     ]
+    },
+    "SubnetIds": [
+     "subnet-05f021f340b7f05bf",
+     "subnet-0ecb15c56ea5a1b85",
+     "subnet-09f679b431d864ba0"
+    ],
+    "Tags": [
+     {
+      "Key": "amplify:deployment-type",
+      "Value": "sandbox"
+     },
+     {
+      "Key": "amplify:friendly-name",
+      "Value": "amplifyData"
+     },
+     {
+      "Key": "created-by",
+      "Value": "amplify"
+     }
+    ],
+    "VpcEndpointType": "Interface",
+    "VpcId": "vpc-0a7c3e4dc80eb40ff"
+   },
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/SQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/SQLVpcEndpoint88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2Assm"
+   }
+  },
+  "SQLVpcEndpoint88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2Assmmessages": {
+   "Type": "AWS::EC2::VPCEndpoint",
+   "Properties": {
+    "PrivateDnsEnabled": false,
+    "SecurityGroupIds": [
+     "sg-082958b3d96edb616"
+    ],
+    "ServiceName": {
+     "Fn::Join": [
+      "",
+      [
+       "com.amazonaws.",
+       {
+        "Ref": "AWS::Region"
+       },
+       ".ssmmessages"
+      ]
+     ]
+    },
+    "SubnetIds": [
+     "subnet-05f021f340b7f05bf",
+     "subnet-0ecb15c56ea5a1b85",
+     "subnet-09f679b431d864ba0"
+    ],
+    "Tags": [
+     {
+      "Key": "amplify:deployment-type",
+      "Value": "sandbox"
+     },
+     {
+      "Key": "amplify:friendly-name",
+      "Value": "amplifyData"
+     },
+     {
+      "Key": "created-by",
+      "Value": "amplify"
+     }
+    ],
+    "VpcEndpointType": "Interface",
+    "VpcId": "vpc-0a7c3e4dc80eb40ff"
+   },
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/SQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/SQLVpcEndpoint88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2Assmmessages"
+   }
+  },
+  "SQLVpcEndpoint88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2Aec2": {
+   "Type": "AWS::EC2::VPCEndpoint",
+   "Properties": {
+    "PrivateDnsEnabled": false,
+    "SecurityGroupIds": [
+     "sg-082958b3d96edb616"
+    ],
+    "ServiceName": {
+     "Fn::Join": [
+      "",
+      [
+       "com.amazonaws.",
+       {
+        "Ref": "AWS::Region"
+       },
+       ".ec2"
+      ]
+     ]
+    },
+    "SubnetIds": [
+     "subnet-05f021f340b7f05bf",
+     "subnet-0ecb15c56ea5a1b85",
+     "subnet-09f679b431d864ba0"
+    ],
+    "Tags": [
+     {
+      "Key": "amplify:deployment-type",
+      "Value": "sandbox"
+     },
+     {
+      "Key": "amplify:friendly-name",
+      "Value": "amplifyData"
+     },
+     {
+      "Key": "created-by",
+      "Value": "amplify"
+     }
+    ],
+    "VpcEndpointType": "Interface",
+    "VpcId": "vpc-0a7c3e4dc80eb40ff"
+   },
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/SQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/SQLVpcEndpoint88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2Aec2"
+   }
+  },
+  "SQLVpcEndpoint88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2Aec2messages": {
+   "Type": "AWS::EC2::VPCEndpoint",
+   "Properties": {
+    "PrivateDnsEnabled": false,
+    "SecurityGroupIds": [
+     "sg-082958b3d96edb616"
+    ],
+    "ServiceName": {
+     "Fn::Join": [
+      "",
+      [
+       "com.amazonaws.",
+       {
+        "Ref": "AWS::Region"
+       },
+       ".ec2messages"
+      ]
+     ]
+    },
+    "SubnetIds": [
+     "subnet-05f021f340b7f05bf",
+     "subnet-0ecb15c56ea5a1b85",
+     "subnet-09f679b431d864ba0"
+    ],
+    "Tags": [
+     {
+      "Key": "amplify:deployment-type",
+      "Value": "sandbox"
+     },
+     {
+      "Key": "amplify:friendly-name",
+      "Value": "amplifyData"
+     },
+     {
+      "Key": "created-by",
+      "Value": "amplify"
+     }
+    ],
+    "VpcEndpointType": "Interface",
+    "VpcId": "vpc-0a7c3e4dc80eb40ff"
+   },
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/SQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/SQLVpcEndpoint88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2Aec2messages"
+   }
+  },
+  "SQLVpcEndpoint88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2Akms": {
+   "Type": "AWS::EC2::VPCEndpoint",
+   "Properties": {
+    "PrivateDnsEnabled": false,
+    "SecurityGroupIds": [
+     "sg-082958b3d96edb616"
+    ],
+    "ServiceName": {
+     "Fn::Join": [
+      "",
+      [
+       "com.amazonaws.",
+       {
+        "Ref": "AWS::Region"
+       },
+       ".kms"
+      ]
+     ]
+    },
+    "SubnetIds": [
+     "subnet-05f021f340b7f05bf",
+     "subnet-0ecb15c56ea5a1b85",
+     "subnet-09f679b431d864ba0"
+    ],
+    "Tags": [
+     {
+      "Key": "amplify:deployment-type",
+      "Value": "sandbox"
+     },
+     {
+      "Key": "amplify:friendly-name",
+      "Value": "amplifyData"
+     },
+     {
+      "Key": "created-by",
+      "Value": "amplify"
+     }
+    ],
+    "VpcEndpointType": "Interface",
+    "VpcId": "vpc-0a7c3e4dc80eb40ff"
+   },
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/SQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/SQLVpcEndpoint88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2Akms"
+   }
+  },
+  "SQLFunction88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A7B73D2A8": {
+   "Type": "AWS::Lambda::Function",
+   "Properties": {
+    "Code": {
+     "S3Bucket": {
+      "Fn::Sub": "cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}"
+     },
+     "S3Key": "51ba59009cfb472fae24aec920c919f9ebbf71fb3cced1ca05c8dbd9873ca056.zip"
+    },
+    "Description": "Amplify-managed SQL function",
+    "Environment": {
+     "Variables": {
+      "engine": "postgres",
+      "CREDENTIAL_STORAGE_METHOD": "SSM",
+      "connectionString": "[\"/amplify/myshop/mahadbaig-sandbox-cedad84d99/RDS_Connect\",\"/amplify/shared/my-shop/RDS_Connect\"]",
+      "SSM_ENDPOINT": {
+       "Fn::Select": [
+        0,
+        {
+         "Fn::GetAtt": [
+          "SQLVpcEndpoint88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2Assm",
+          "DnsEntries"
+         ]
+        }
+       ]
+      }
+     }
+    },
+    "Handler": "handler.run",
+    "Layers": [
+     {
+      "Fn::GetAtt": [
+       "SQLLayerVersionCustomResource88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2AF0D62421",
+       "Body"
+      ]
+     }
+    ],
+    "Role": {
+     "Fn::GetAtt": [
+      "SQLLambdaRole88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A9CE4E8B4",
+      "Arn"
+     ]
+    },
+    "Runtime": "nodejs24.x",
+    "Tags": [
+     {
+      "Key": "amplify:deployment-type",
+      "Value": "sandbox"
+     },
+     {
+      "Key": "amplify:friendly-name",
+      "Value": "amplifyData"
+     },
+     {
+      "Key": "amplify:function-type",
+      "Value": "sql-data-source"
+     },
+     {
+      "Key": "created-by",
+      "Value": "amplify"
+     }
+    ],
+    "Timeout": 30,
+    "VpcConfig": {
+     "SecurityGroupIds": [
+      "sg-082958b3d96edb616"
+     ],
+     "SubnetIds": [
+      "subnet-05f021f340b7f05bf",
+      "subnet-0ecb15c56ea5a1b85",
+      "subnet-09f679b431d864ba0"
+     ]
+    }
+   },
+   "DependsOn": [
+    "SQLLambdaRole88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2ADefaultPolicy8116CCE5",
+    "SQLLambdaRole88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A9CE4E8B4"
+   ],
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/SQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/SQLFunction88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/Resource"
+   }
+  },
+  "SQLPatchingLambdaRole88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A14B31103": {
+   "Type": "AWS::IAM::Role",
+   "Properties": {
+    "AssumeRolePolicyDocument": {
+     "Statement": [
+      {
+       "Action": "sts:AssumeRole",
+       "Effect": "Allow",
+       "Principal": {
+        "Service": "lambda.amazonaws.com"
+       }
+      }
+     ],
+     "Version": "2012-10-17"
+    },
+    "RoleName": {
+     "Fn::Join": [
+      "",
+      [
+       "SQLPatchingLambdaRol8776c5-",
+       {
+        "Ref": "referencetoamplifymyshopmahadbaigsandboxcedad84d99dataamplifyDataGraphQLAPIC6C70B09ApiId"
+       },
+       "-NONE"
+      ]
+     ]
+    },
+    "Tags": [
+     {
+      "Key": "amplify:deployment-type",
+      "Value": "sandbox"
+     },
+     {
+      "Key": "amplify:friendly-name",
+      "Value": "amplifyData"
+     },
+     {
+      "Key": "created-by",
+      "Value": "amplify"
+     }
+    ]
+   },
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/SQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/SQLPatchingLambdaRole88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/Resource"
+   }
+  },
+  "SQLPatchingLambdaRole88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2ADefaultPolicy3221119D": {
+   "Type": "AWS::IAM::Policy",
+   "Properties": {
+    "PolicyDocument": {
+     "Statement": [
+      {
+       "Action": [
+        "ec2:CreateNetworkInterface",
+        "ec2:DescribeNetworkInterfaces",
+        "ec2:DeleteNetworkInterface"
+       ],
+       "Effect": "Allow",
+       "Resource": "*"
+      }
+     ],
+     "Version": "2012-10-17"
+    },
+    "PolicyName": "SQLPatchingLambdaRole88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2ADefaultPolicy3221119D",
+    "Roles": [
+     {
+      "Ref": "SQLPatchingLambdaRole88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A14B31103"
+     }
+    ]
+   },
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/SQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/SQLPatchingLambdaRole88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/DefaultPolicy/Resource"
+   }
+  },
+  "SQLPatchingLambdaRolePolicy88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2AD462E909": {
+   "Type": "AWS::IAM::Policy",
+   "Properties": {
+    "PolicyDocument": {
+     "Statement": [
+      {
+       "Action": [
+        "logs:CreateLogGroup",
+        "logs:CreateLogStream",
+        "logs:PutLogEvents"
+       ],
+       "Effect": "Allow",
+       "Resource": "arn:aws:logs:*:*:*"
+      },
+      {
+       "Action": "lambda:UpdateFunctionConfiguration",
+       "Effect": "Allow",
+       "Resource": {
+        "Fn::GetAtt": [
+         "SQLFunction88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A7B73D2A8",
+         "Arn"
+        ]
+       }
+      },
+      {
+       "Action": [
+        "lambda:GetLayerVersion",
+        "lambda:GetLayerVersionPolicy"
+       ],
+       "Effect": "Allow",
+       "Resource": "*"
+      }
+     ],
+     "Version": "2012-10-17"
+    },
+    "PolicyName": {
+     "Fn::Join": [
+      "",
+      [
+       "SQLPatchingLambdaRol8776c5-",
+       {
+        "Ref": "referencetoamplifymyshopmahadbaigsandboxcedad84d99dataamplifyDataGraphQLAPIC6C70B09ApiId"
+       },
+       "-NONEPolicy"
+      ]
+     ]
+    },
+    "Roles": [
+     {
+      "Ref": "SQLPatchingLambdaRole88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A14B31103"
+     }
+    ]
+   },
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/SQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/SQLPatchingLambdaRolePolicy88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/Resource"
+   }
+  },
+  "SQLLambdaLayerPatchingFunction88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A2B6B8B1E": {
+   "Type": "AWS::Lambda::Function",
+   "Properties": {
+    "Code": {
+     "S3Bucket": {
+      "Fn::Sub": "cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}"
+     },
+     "S3Key": "b6abb18b6302529e6c5040d4e6f289bc7e9160023d53f432d2b579f5ad1f8036.zip"
+    },
+    "Environment": {
+     "Variables": {
+      "LAMBDA_FUNCTION_ARN": {
+       "Fn::GetAtt": [
+        "SQLFunction88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A7B73D2A8",
+        "Arn"
+       ]
+      }
+     }
+    },
+    "Handler": "index.handler",
+    "Role": {
+     "Fn::GetAtt": [
+      "SQLPatchingLambdaRole88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A14B31103",
+      "Arn"
+     ]
+    },
+    "Runtime": "nodejs24.x",
+    "Tags": [
+     {
+      "Key": "amplify:deployment-type",
+      "Value": "sandbox"
+     },
+     {
+      "Key": "amplify:friendly-name",
+      "Value": "amplifyData"
+     },
+     {
+      "Key": "created-by",
+      "Value": "amplify"
+     }
+    ],
+    "Timeout": 360
+   },
+   "DependsOn": [
+    "SQLPatchingLambdaRole88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2ADefaultPolicy3221119D",
+    "SQLPatchingLambdaRole88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A14B31103"
+   ],
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/SQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/SQLLambdaLayerPatchingFunction88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/Resource"
+   }
+  },
+  "SQLLambdaLayerPatchingFunction88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2AAllowInvokeamplifymyshopmahadbaigsandboxcedad84d99dataamplifyDataSQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2ASQLLambdaLayerPatchingTopic88b6e2981f95b7bc667A8AB526A": {
+   "Type": "AWS::Lambda::Permission",
+   "Properties": {
+    "Action": "lambda:InvokeFunction",
+    "FunctionName": {
+     "Fn::GetAtt": [
+      "SQLLambdaLayerPatchingFunction88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A2B6B8B1E",
+      "Arn"
+     ]
+    },
+    "Principal": "sns.amazonaws.com",
+    "SourceArn": {
+     "Fn::GetAtt": [
+      "SQLLambdaLayerPatchingTopicARNResolver88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A53551D88",
+      "Body"
+     ]
+    }
+   },
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/SQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/SQLLambdaLayerPatchingFunction88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/AllowInvoke:amplifymyshopmahadbaigsandboxcedad84d99dataamplifyDataSQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2ASQLLambdaLayerPatchingTopic88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A4294E4F9"
+   }
+  },
+  "SQLLambdaLayerPatchingFunction88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2ASQLLambdaLayerPatchingTopic88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2ADE915A04": {
+   "Type": "AWS::SNS::Subscription",
+   "Properties": {
+    "Endpoint": {
+     "Fn::GetAtt": [
+      "SQLLambdaLayerPatchingFunction88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A2B6B8B1E",
+      "Arn"
+     ]
+    },
+    "FilterPolicy": {
+     "Region": [
+      {
+       "Ref": "AWS::Region"
+      }
+     ]
+    },
+    "Protocol": "lambda",
+    "Region": {
+     "Fn::Select": [
+      3,
+      {
+       "Fn::Split": [
+        ":",
+        {
+         "Fn::GetAtt": [
+          "SQLLambdaLayerPatchingTopicARNResolver88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A53551D88",
+          "Body"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "TopicArn": {
+     "Fn::GetAtt": [
+      "SQLLambdaLayerPatchingTopicARNResolver88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A53551D88",
+      "Body"
+     ]
+    }
+   },
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/SQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/SQLLambdaLayerPatchingFunction88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/SQLLambdaLayerPatchingTopic88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/Resource"
+   }
+  },
+  "SQLLambdaLayerPatchingTopicARNResolver88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A53551D88": {
+   "Type": "Custom::SQLSNSTopicARNCustomResource",
+   "Properties": {
+    "ServiceToken": {
+     "Fn::GetAtt": [
+      "AWS679f53fac002430cb0da5b7982bd22872D164C4C",
+      "Arn"
+     ]
+    },
+    "Create": {
+     "Fn::Join": [
+      "",
+      [
+       "{\"service\":\"S3\",\"action\":\"getObject\",\"region\":\"us-east-1\",\"parameters\":{\"Bucket\":\"amplify-rds-layer-resources\",\"Key\":\"sql-sns-topic-versions/",
+       {
+        "Ref": "AWS::Region"
+       },
+       "\"},\"physicalResourceId\":{\"id\":\"SQLLambdaLayerPatchingTopicARNResolver88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A\"}}"
+      ]
+     ]
+    },
+    "Update": {
+     "Fn::Join": [
+      "",
+      [
+       "{\"service\":\"S3\",\"action\":\"getObject\",\"region\":\"us-east-1\",\"parameters\":{\"Bucket\":\"amplify-rds-layer-resources\",\"Key\":\"sql-sns-topic-versions/",
+       {
+        "Ref": "AWS::Region"
+       },
+       "\"},\"physicalResourceId\":{\"id\":\"SQLLambdaLayerPatchingTopicARNResolver88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A\"}}"
+      ]
+     ]
+    },
+    "InstallLatestAwsSdk": false
+   },
+   "DependsOn": [
+    "SQLLambdaLayerPatchingTopicARNResolver88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2ACustomResourcePolicyAF6FC177"
+   ],
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/SQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/SQLLambdaLayerPatchingTopicARNResolver88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/Resource/Default"
+   }
+  },
+  "SQLLambdaLayerPatchingTopicARNResolver88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2ACustomResourcePolicyAF6FC177": {
+   "Type": "AWS::IAM::Policy",
+   "Properties": {
+    "PolicyDocument": {
+     "Statement": [
+      {
+       "Action": "s3:GetObject",
+       "Effect": "Allow",
+       "Resource": {
+        "Fn::Join": [
+         "",
+         [
+          "arn:aws:s3:::amplify-rds-layer-resources/sql-sns-topic-versions/",
+          {
+           "Ref": "AWS::Region"
+          }
+         ]
+        ]
+       }
+      }
+     ],
+     "Version": "2012-10-17"
+    },
+    "PolicyName": "SQLLambdaLayerPatchingTopicARNResolver88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2ACustomResourcePolicyAF6FC177",
+    "Roles": [
+     {
+      "Ref": "AWS679f53fac002430cb0da5b7982bd2287ServiceRoleC1EA0FF2"
+     }
+    ]
+   },
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/SQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/SQLLambdaLayerPatchingTopicARNResolver88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/CustomResourcePolicy/Resource"
+   }
+  },
+  "SQLLambdaDataSource88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2AServiceRole12F26833": {
+   "Type": "AWS::IAM::Role",
+   "Properties": {
+    "AssumeRolePolicyDocument": {
+     "Statement": [
+      {
+       "Action": "sts:AssumeRole",
+       "Effect": "Allow",
+       "Principal": {
+        "Service": "appsync.amazonaws.com"
+       }
+      }
+     ],
+     "Version": "2012-10-17"
+    },
+    "Tags": [
+     {
+      "Key": "amplify:deployment-type",
+      "Value": "sandbox"
+     },
+     {
+      "Key": "amplify:friendly-name",
+      "Value": "amplifyData"
+     },
+     {
+      "Key": "created-by",
+      "Value": "amplify"
+     }
+    ]
+   },
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/SQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/SQLLambdaDataSource88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/ServiceRole/Resource"
+   }
+  },
+  "SQLLambdaDataSource88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2AServiceRoleDefaultPolicy27C82810": {
+   "Type": "AWS::IAM::Policy",
+   "Properties": {
+    "PolicyDocument": {
+     "Statement": [
+      {
+       "Action": "lambda:InvokeFunction",
+       "Effect": "Allow",
+       "Resource": [
+        {
+         "Fn::GetAtt": [
+          "SQLFunction88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A7B73D2A8",
+          "Arn"
+         ]
+        },
+        {
+         "Fn::Join": [
+          "",
+          [
+           {
+            "Fn::GetAtt": [
+             "SQLFunction88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A7B73D2A8",
+             "Arn"
+            ]
+           },
+           ":*"
+          ]
+         ]
+        }
+       ]
+      }
+     ],
+     "Version": "2012-10-17"
+    },
+    "PolicyName": "SQLLambdaDataSource88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2AServiceRoleDefaultPolicy27C82810",
+    "Roles": [
+     {
+      "Ref": "SQLLambdaDataSource88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2AServiceRole12F26833"
+     }
+    ]
+   },
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/SQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/SQLLambdaDataSource88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/ServiceRole/DefaultPolicy/Resource"
+   }
+  },
+  "SQLLambdaDataSource88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A": {
+   "Type": "AWS::AppSync::DataSource",
+   "Properties": {
+    "ApiId": {
+     "Ref": "referencetoamplifymyshopmahadbaigsandboxcedad84d99dataamplifyDataGraphQLAPIC6C70B09ApiId"
+    },
+    "LambdaConfig": {
+     "LambdaFunctionArn": {
+      "Fn::GetAtt": [
+       "SQLFunction88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A7B73D2A8",
+       "Arn"
+      ]
+     }
+    },
+    "Name": "SQLLambdaDataSource88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A",
+    "ServiceRoleArn": {
+     "Fn::GetAtt": [
+      "SQLLambdaDataSource88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2AServiceRole12F26833",
+      "Arn"
+     ]
+    },
+    "Type": "AWS_LAMBDA"
+   },
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/SQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/SQLLambdaDataSource88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/Resource"
+   }
+  },
+  "CDKMetadata": {
+   "Type": "AWS::CDK::Metadata",
+   "Properties": {
+    "Analytics": "v2:deflate64:H4sIAAAAAAAA/12PT0+EQAzFP8veh+pCol53UU/GEDBeyTAU0gU6hA6SDZnvbgDx3+n93mua9oUQ3j/A7UFPEpiyCVoqYH5FcVhmTptGmVGc7fIBxY6DQYHTJPGapV+R0pPkc6u7otQwZ8R1i87y88jGkWX1DXHFvznBoSMRsuwV6Q7mxLZkrutoo9S2uNhFvZIo1yLoBE6LKIngPJoG3VkLKjQhxBW/J/ETl70ldkpYYM7GQsxA/X71j3+zPZll3Svd93JlA/PLWuRRO51t9eKKf5z36l/75b+d18cyp2viWu2pV2xLhIvcfIR3cIzgeLgIUTCM7KhDSDf9BEmJqzeKAQAA"
+   },
+   "Metadata": {
+    "aws:cdk:path": "amplify-myshop-mahadbaig-sandbox-cedad84d99/data/amplifyData/SQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A/CDKMetadata/Default"
+   },
+   "Condition": "CDKMetadataAvailable"
+  }
+ },
+ "Conditions": {
+  "CDKMetadataAvailable": {
+   "Fn::Or": [
+    {
+     "Fn::Or": [
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "af-south-1"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "ap-east-1"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "ap-northeast-1"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "ap-northeast-2"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "ap-northeast-3"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "ap-south-1"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "ap-south-2"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "ap-southeast-1"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "ap-southeast-2"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "ap-southeast-3"
+       ]
+      }
+     ]
+    },
+    {
+     "Fn::Or": [
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "ap-southeast-4"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "ca-central-1"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "ca-west-1"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "cn-north-1"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "cn-northwest-1"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "eu-central-1"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "eu-central-2"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "eu-north-1"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "eu-south-1"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "eu-south-2"
+       ]
+      }
+     ]
+    },
+    {
+     "Fn::Or": [
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "eu-west-1"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "eu-west-2"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "eu-west-3"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "il-central-1"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "me-central-1"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "me-south-1"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "sa-east-1"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "us-east-1"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "us-east-2"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "us-west-1"
+       ]
+      }
+     ]
+    },
+    {
+     "Fn::Equals": [
+      {
+       "Ref": "AWS::Region"
+      },
+      "us-west-2"
+     ]
+    }
+   ]
+  }
+ },
+ "Parameters": {
+  "referencetoamplifymyshopmahadbaigsandboxcedad84d99dataamplifyDataGraphQLAPIC6C70B09ApiId": {
+   "Type": "String"
+  }
+ },
+ "Outputs": {
+  "amplifymyshopmahadbaigsandboxcedad84d99dataamplifyDataSQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2ASQLLambdaDataSource88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2AEF1CB97FName": {
+   "Value": {
+    "Fn::GetAtt": [
+     "SQLLambdaDataSource88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A",
+     "Name"
+    ]
+   }
+  },
+  "amplifymyshopmahadbaigsandboxcedad84d99dataamplifyDataSQLApiStack88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2ASQLFunction88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A1763047FArn": {
+   "Value": {
+    "Fn::GetAtt": [
+     "SQLFunction88b6e2981f95b7bc667aIDfWbuGkCcl7rn4mtKtjIV2A7B73D2A8",
+     "Arn"
+    ]
+   }
+  }
+ }
+}

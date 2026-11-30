@@ -1,21 +1,24 @@
 import axios from "axios";
 
-const BASE_URL = "https://fakestoreapi.com";
+const FALLBACK_URL = "https://fakestoreapi.com";
+const BASE_URL = (process.env.REACT_API || FALLBACK_URL).trim();
 
 export const callAPI = async (method, endpoint, data = null) => {
-  const config = {
-    url: `${BASE_URL}${endpoint}`,
-    method,
-    data,
-  };
+  if (!BASE_URL) {
+    throw new Error("REACT_API is not set");
+  }
 
-  return new Promise((resolve, reject) => {
-    axios(config)
-      .then((response) => {
-        resolve(response.data);
-      })
-      .catch((err) => {
-        reject(err.response);
-      });
-  });
+  const cleanBase = BASE_URL.replace(/\/+$/, "");
+  const cleanEndpoint = endpoint.startsWith("/") ? endpoint : `/${endpoint}`;
+
+  try {
+    const response = await axios({
+      url: `${cleanBase}${cleanEndpoint}`,
+      method,
+      data,
+    });
+    return response.data;
+  } catch (err) {
+    throw err.response || err;
+  }
 };
